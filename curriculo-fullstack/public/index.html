@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Curriculo Full Stack</title>
+    <link rel="stylesheet" href="/styles.css">
+  </head>
+  <body>
+    <main class="app">
+      <section class="resume-shell" aria-label="Curriculo">
+        <aside class="profile-panel">
+          <div class="avatar" id="avatar">MC</div>
+          <h1 id="name">Carregando...</h1>
+          <p id="role"></p>
+
+          <div class="contact-list">
+            <a id="email" href="#"></a>
+            <a id="phone" href="#"></a>
+            <span id="location"></span>
+            <a id="linkedin" href="#" target="_blank" rel="noreferrer"></a>
+            <a id="github" href="#" target="_blank" rel="noreferrer"></a>
+          </div>
+
+          <div>
+            <h2>Competencias</h2>
+            <div class="skills" id="skills"></div>
+          </div>
+        </aside>
+
+        <section class="content-panel">
+          <div class="topbar">
+            <div>
+              <span class="eyebrow">Curriculo editavel</span>
+              <h2>Perfil profissional</h2>
+            </div>
+            <button id="toggle-editor" type="button">Editar</button>
+          </div>
+
+          <p class="summary" id="summary"></p>
+
+          <section>
+            <h2>Experiencia</h2>
+            <div class="timeline" id="experience"></div>
+          </section>
+
+          <section>
+            <h2>Projetos</h2>
+            <div class="project-grid" id="projects"></div>
+          </section>
+
+          <section>
+            <h2>Formacao</h2>
+            <div class="timeline compact" id="education"></div>
+          </section>
+        </section>
+      </section>
+
+      <aside class="editor" id="editor" aria-label="Editor de curriculo">
+        <div class="editor-header">
+          <div>
+            <span class="eyebrow">Painel</span>
+            <h2>Editar dados</h2>
+          </div>
+          <button id="close-editor" type="button" aria-label="Fechar editor">x</button>
+        </div>
+
+        <form id="resume-form">
+          <label>Nome
+            <input id="input-name" name="name" required>
+          </label>
+          <label>Cargo
+            <input id="input-role" name="role" required>
+          </label>
+          <label>Email
+            <input id="input-email" name="email" type="email" required>
+          </label>
+          <label>Telefone
+            <input id="input-phone" name="phone">
+          </label>
+          <label>Localizacao
+            <input id="input-location" name="location">
+          </label>
+          <label>LinkedIn
+            <input id="input-linkedin" name="linkedin">
+          </label>
+          <label>GitHub
+            <input id="input-github" name="github">
+          </label>
+          <label>Resumo
+            <textarea id="input-summary" name="summary" rows="5"></textarea>
+          </label>
+          <label>Competencias
+            <input id="input-skills" name="skills" placeholder="JavaScript, Node.js, SQL">
+          </label>
+
+          <div class="editor-note">
+            Experiencias, projetos e formacao podem ser editados diretamente no arquivo <strong>data/resume.json</strong>.
+          </div>
+
+          <button class="save-button" type="submit">Salvar curriculo</button>
+          <p class="status" id="status"></p>
+        </form>
+      </aside>
+    </main>
+
+    <script src="/app.js"></script>
+  </body>
+</html>

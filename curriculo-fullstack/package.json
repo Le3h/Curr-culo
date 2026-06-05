@@ -1,0 +1,17 @@
+{
+  "name": "curriculo-fullstack",
+  "version": "1.0.0",
+  "description": "Projeto full stack para criar, editar e publicar um curriculo.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  },
+  "keywords": [
+    "curriculo",
+    "portfolio",
+    "fullstack"
+  ],
+  "author": "",
+  "license": "MIT"
+}

@@ -1,0 +1,53 @@
+{
+  "name": "Marina Costa",
+  "role": "Desenvolvedora Full Stack Junior",
+  "location": "Sao Paulo, SP",
+  "email": "marina.costa@email.com",
+  "phone": "+55 11 90000-0000",
+  "linkedin": "linkedin.com/in/marinacosta",
+  "github": "github.com/marinacosta",
+  "summary": "Desenvolvedora full stack com foco em interfaces limpas, APIs bem organizadas e produtos que resolvem problemas reais. Experiencia com JavaScript, Node.js, bancos de dados e boas praticas de versionamento.",
+  "skills": [
+    "JavaScript",
+    "Node.js",
+    "HTML",
+    "CSS",
+    "REST APIs",
+    "SQL",
+    "Git",
+    "UI responsiva"
+  ],
+  "experience": [
+    {
+      "company": "Nexa Labs",
+      "position": "Estagiaria Full Stack",
+      "period": "2025 - atual",
+      "description": "Construcao de telas administrativas, integracao com APIs REST e manutencao de componentes reutilizaveis em projetos web."
+    },
+    {
+      "company": "Freelance",
+      "position": "Desenvolvedora Web",
+      "period": "2024 - 2025",
+      "description": "Criacao de landing pages, formularios, dashboards simples e automacoes para pequenos negocios."
+    }
+  ],
+  "education": [
+    {
+      "school": "Faculdade de Tecnologia",
+      "course": "Analise e Desenvolvimento de Sistemas",
+      "period": "2023 - 2026"
+    }
+  ],
+  "projects": [
+    {
+      "name": "Gestor de Tarefas",
+      "description": "Aplicacao web com filtros, persistencia local e painel de produtividade.",
+      "link": "github.com/marinacosta/gestor-tarefas"
+    },
+    {
+      "name": "API de Curriculo",
+      "description": "API REST em Node.js para armazenar e servir dados profissionais.",
+      "link": "github.com/marinacosta/api-curriculo"
+    }
+  ]
+}
